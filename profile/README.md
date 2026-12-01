@@ -2,46 +2,55 @@
 
 # 🦔 Caffoot
 
-### Infrastructure, Simplified.
+### Everyday IT Management, Simplified.
 
-**Practical, approachable infrastructure management for homelabs and small teams.**
+**Free, open-source IT management software for small businesses, IT teams and homelabs.**
 
-[Explore Caffoot Lite](https://github.com/Caffoot/Caffoot-Lite) · [Download the latest release](https://github.com/Caffoot/Caffoot-Lite/releases/latest) · [Documentation](https://github.com/Caffoot/Caffoot-Lite#readme)
+Your infrastructure. Your users. Your data.
+
+[Website](https://caffoot.co.uk) · [Explore Caffoot Lite](https://github.com/Caffoot/Caffoot-Lite) · [Installation](https://github.com/Caffoot/Caffoot-Lite/blob/main/INSTALLATION.md)
 
 </div>
 
 ---
 
-## Welcome to Caffoot
+## Welcome To Caffoot
 
-Caffoot is an open-source project focused on making everyday IT infrastructure easier to organise and understand. Whether you're documenting a homelab or managing a small team's network, our aim is to provide clear, practical tools without unnecessary complexity.
+Caffoot Lite brings IT asset management and ticketing software together with infrastructure, people and equipment management in one self-hosted application.
 
-## Our projects
+Designed for everyday IT management, Caffoot Lite helps you stay organised without unnecessary complexity.
 
-### 🟠 [Caffoot Lite](https://github.com/Caffoot/Caffoot-Lite)
+## What Can You Do With Caffoot Lite?
 
-**Free, open-source IP address management, infrastructure inventory and rack documentation.**
+- **IT Asset Management** — manage equipment, stock, assignments and returns.
+- **IT Support Ticketing** — manage employee support requests through an integrated Service Desk.
+- **Device Inventory** — document physical devices and virtual machines.
+- **Network Management** — manage IP addresses, subnets and network racks.
+- **Staff and Departments** — organise people and their assigned equipment.
+- **Suppliers and Equipment Lifecycle** — manage supplier records, warranties and planned replacements.
 
-- Keep track of devices, IP addresses, subnets and reservations.
-- Organise equipment and visualise rack space.
-- **Current release — v2.0.1 (Docker/SQLite):** shared central database, administrator-managed users, MFA and authorised multi-user access. Install with Docker Compose or Portainer, including on Raspberry Pi 5.
+[![Caffoot Lite Dashboard](https://raw.githubusercontent.com/Caffoot/Caffoot-Lite/780206229c61565a19e9a60a809db4c92f797092/docs/how-tos/features-and-instructions/v2.2/screenshots/dashboard-overview-v22.png)](https://github.com/Caffoot/Caffoot-Lite)
 
-[![Caffoot Lite dashboard](https://raw.githubusercontent.com/Caffoot/Caffoot-Lite/main/docs/screenshots/dashboard.png)](https://github.com/Caffoot/Caffoot-Lite)
+## Get Started
 
-**[Get Caffoot Lite v2.0.1](https://github.com/Caffoot/Caffoot-Lite/releases/tag/v2.0.1)** · [Installation guide](https://github.com/Caffoot/Caffoot-Lite/blob/main/INSTALLATION.md) · [User guides](https://github.com/Caffoot/Caffoot-Lite/blob/main/docs/How%20To%27s/Features%20and%20Instructions/README.md)
+Caffoot Lite is free, open-source and self-hosted. It runs using Docker on supported 64-bit AMD64 and ARM64 systems, including Raspberry Pi 5.
 
-> **Your data matters:** v2.0.1 keeps authoritative inventory in the server's persistent SQLite database, which you back up using trusted external Docker/volume tools. If you're upgrading from the older [standalone HTML v1.3.3 release](https://github.com/Caffoot/Caffoot-Lite/releases/tag/v1.3.3), its JSON export can be imported into v2.0.1 as a **one-way migration** — not as an ongoing database backup.
+**[Visit The Website](https://caffoot.co.uk)** · **[Installation Guide](https://github.com/Caffoot/Caffoot-Lite/blob/main/INSTALLATION.md)** · **[Latest Release](https://github.com/Caffoot/Caffoot-Lite/releases/latest)**
 
-## Get involved
+## Get Involved
 
-Caffoot is an evolving project. Explore [Caffoot Lite](https://github.com/Caffoot/Caffoot-Lite), report issues or suggest improvements through its [issue tracker](https://github.com/Caffoot/Caffoot-Lite/issues).
+Caffoot Lite is an open-source community project, and everyone is welcome to help.
+
+Whether you use the software, report a bug, suggest an improvement, contribute code or help improve the documentation, your participation is welcome. You don't need to be a developer to contribute.
+
+[Explore Caffoot Lite](https://github.com/Caffoot/Caffoot-Lite) · [Get Involved](https://github.com/Caffoot/Caffoot-Lite/issues)
 
 ---
 
 <div align="center">
 
-**Caffoot — Infrastructure, Simplified.**
+**Simplicity in everything.**
 
-*Built for homelabs, small teams and people who want their infrastructure to make sense.*
+Your infrastructure. Your users. Your data.
 
 </div>
