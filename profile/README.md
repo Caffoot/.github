@@ -16,7 +16,7 @@ Your infrastructure. Your users. Your data.
 
 ## Welcome To Caffoot
 
-Caffoot Lite brings IT asset management and ticketing software together with infrastructure, people and equipment management in one self-hosted application.
+Caffoot Lite is free, self-hosted IT asset management and ticketing software that helps you manage your infrastructure, people, equipment and everyday IT support in one place.
 
 Designed for everyday IT management, Caffoot Lite helps you stay organised without unnecessary complexity.
 
@@ -26,14 +26,16 @@ Designed for everyday IT management, Caffoot Lite helps you stay organised witho
 - **IT Support Ticketing** — manage employee support requests through an integrated Service Desk.
 - **Device Inventory** — document physical devices and virtual machines.
 - **Network Management** — manage IP addresses, subnets and network racks.
-- **Staff and Departments** — organise people and their assigned equipment.
-- **Suppliers and Equipment Lifecycle** — manage supplier records, warranties and planned replacements.
+- **Staff And Departments** — organise people and their assigned equipment.
+- **Suppliers And Equipment Lifecycle** — manage supplier records, warranties and planned replacements.
 
-[![Caffoot Lite Dashboard](https://raw.githubusercontent.com/Caffoot/Caffoot-Lite/780206229c61565a19e9a60a809db4c92f797092/docs/how-tos/features-and-instructions/v2.2/screenshots/dashboard-overview-v22.png)](https://github.com/Caffoot/Caffoot-Lite)
+[![Caffoot Lite v2.2 dashboard showing device inventory, IP address allocations, network racks and available navigation sections.](https://raw.githubusercontent.com/Caffoot/Caffoot-Lite/780206229c61565a19e9a60a809db4c92f797092/docs/how-tos/features-and-instructions/v2.2/screenshots/dashboard-overview-v22.png)](https://github.com/Caffoot/Caffoot-Lite)
+
+*The Caffoot Lite dashboard provides an overview of your IT infrastructure and quick access to everyday management tools.*
 
 ## Get Started
 
-Caffoot Lite is free, open-source and self-hosted. It runs using Docker on supported 64-bit AMD64 and ARM64 systems, including Raspberry Pi 5.
+Caffoot Lite runs using Docker on supported 64-bit Intel, AMD and ARM systems, including Raspberry Pi 5.
 
 **[Visit The Website](https://caffoot.co.uk)** · **[Installation Guide](https://github.com/Caffoot/Caffoot-Lite/blob/main/INSTALLATION.md)** · **[Latest Release](https://github.com/Caffoot/Caffoot-Lite/releases/latest)**
 
